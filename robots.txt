@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paycheckcalcpro.vercel.app/sitemap.xml
