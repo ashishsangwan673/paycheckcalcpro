@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Georgia Paycheck Calculator 2027: Take-Home Pay After Tax</title><meta name="description" content="Free Georgia paycheck calculator for 2027. Salary and hourly take-home pay after federal tax, Social Security, Medicare and Georgia state tax.">
+<link rel="canonical" href="https://paycheckcalcpro.vercel.app/georgia-paycheck-calculator"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:title" content="Georgia Paycheck Calculator 2027: Take-Home Pay After Tax"><meta property="og:description" content="Free Georgia paycheck calculator for 2027. Salary and hourly take-home pay after federal tax, Social Security, Medicare and Georgia state tax."><meta property="og:type" content="website"><meta property="og:url" content="https://paycheckcalcpro.vercel.app/georgia-paycheck-calculator">
+<meta name="twitter:card" content="summary"><meta name="theme-color" content="#0c2233">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a7c5c'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>$</text></svg>">
+<link rel="stylesheet" href="/style.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much state tax does a $60,000 salary pay in Georgia?", "acceptedAnswer": {"@type": "Answer", "text": "Use the calculator above with Georgia selected \u2014 it applies a flat state income tax rate on top of 2027 federal withholding, Social Security and Medicare, so you see the full paycheck, not just the state slice."}}, {"@type": "Question", "name": "Does Georgia tax my 401(k)?", "acceptedAnswer": {"@type": "Answer", "text": "A traditional 401(k) lowers federal tax everywhere. State treatment varies \u2014 Pennsylvania, for example, taxes 401(k) contributions \u2014 so treat the state figure as an estimate and check your pay stub."}}, {"@type": "Question", "name": "How accurate is this?", "acceptedAnswer": {"@type": "Answer", "text": "Federal withholding follows the 2027 IRS Publication 15-T method. State tax uses the published rate structure, rounded, without every local rule. Treat it as a close estimate, not tax advice."}}]}</script></head>
+<body data-state="GA">
+<header class="top"><a class="logo" href="/">Paycheck<span>Calc</span>Pro</a><nav>
+<a href="/">Calculator</a><a href="/virginia-paycheck-calculator">States</a><a href="/hourly-to-salary-chart">Guides</a><a href="/about">About</a><a href="/contact">Contact</a>
+</nav></header>
+<main class="wrap">
+<div class="hero"><h1>Georgia Paycheck Calculator 2027</h1>
+<p>Your Georgia take-home pay after federal tax, Social Security, Medicare and Georgia state tax (a flat state income tax rate). Salary or hourly, with 401(k), health insurance and W-4 details.</p></div>
+
+<div class="calc">
+<section class="card" aria-label="Paycheck calculator inputs"><h2>Your pay</h2>
+<div class="seg"><button id="bSalary" onclick="setMode('salary')">Salary</button><button id="bHourly" onclick="setMode('hourly')">Hourly</button></div>
+<div id="salaryBox"><label for="salary">Annual salary before tax ($)</label><input id="salary" type="number" value="60000" min="0" step="500"></div>
+<div id="hourlyBox" style="display:none"><div class="row2">
+<div><label for="rate">Hourly rate ($)</label><input id="rate" type="number" value="25" min="0" step="0.25"></div>
+<div><label for="hours">Hours per week</label><input id="hours" type="number" value="40" min="0" max="100"></div></div>
+<label for="overtime">Overtime hours per week (paid at 1.5×)</label><input id="overtime" type="number" value="0" min="0"></div>
+<div class="row2">
+<div><label for="state">State — Georgia</label><select id="state"><option value="">Other state / no state tax (federal only)</option><option value="VA">Virginia</option><option value="NJ">New Jersey</option><option value="GA">Georgia</option><option value="IN">Indiana</option><option value="NC">North Carolina</option><option value="PA">Pennsylvania</option><option value="MI">Michigan</option><option value="IL">Illinois</option><option value="">— No income tax: AK, FL, NV, NH, SD, TN, TX, WA, WY —</option></select></div>
+<div><label for="freq">Pay schedule</label><select id="freq"><option value="52">Weekly (52)</option><option value="26" selected>Every 2 weeks (26)</option><option value="24">Twice a month (24)</option><option value="12">Monthly (12)</option></select></div></div>
+<label for="status">Filing status (Form W-4)</label><select id="status"><option value="single">Single / married filing separately</option><option value="mfj">Married filing jointly</option><option value="hoh">Head of household</option></select>
+<details><summary>Deductions &amp; W-4 details</summary>
+<div class="row2"><div><label for="k401">Traditional 401(k) (% of pay)</label><input id="k401" type="number" value="0" min="0" max="90"></div>
+<div><label for="health">Health insurance per paycheck ($)</label><input id="health" type="number" value="0" min="0"></div></div>
+<div class="row2"><div><label for="credits">W-4 Step 3 credits per year ($)</label><input id="credits" type="number" value="0" min="0"></div>
+<div><label for="extra">Extra withholding per paycheck ($)</label><input id="extra" type="number" value="0" min="0"></div></div>
+<label for="local">City / county tax (% of pay, if any)</label><input id="local" type="number" value="0" min="0" step="0.1">
+</details></section>
+<section class="card" aria-label="Result"><h2>Your take-home pay</h2>
+<div class="big" id="netCheck">—</div><p class="sub" id="netYear">per paycheck, after tax</p>
+<div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><svg id="donut" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="Where your pay goes"></svg>
+<div style="flex:1;min-width:220px" id="bars"></div></div>
+<table><thead><tr><th>Item</th><th>Per paycheck</th><th>Per year</th></tr></thead><tbody id="rows"></tbody></table>
+<button class="btn" id="copyBtn" onclick="copyResult()">Copy result</button>
+<button class="btn alt" id="shareBtn" onclick="shareLink()">Share link</button>
+<button class="btn alt" onclick="window.print()">Print / PDF</button>
+<p class="sub">Estimate using 2027 withholding rates. Updates as you type — no sign-up, nothing you type leaves your browser.</p>
+</section></div>
+<section class="card" style="margin-top:22px"><h2>How Georgia paycheck tax works</h2>
+<p>Every Georgia paycheck starts with gross pay. Pre-tax deductions such as a traditional 401(k) and health insurance come off first, then federal income tax under the 2027 IRS withholding tables, then Social Security (6.2% up to $192,300) and Medicare (1.45%, plus 0.9% above $200,000). Georgia state tax — a flat state income tax rate — comes off after that, and any city or county tax can be added in the deductions panel.</p>
+<p>State tax is often the difference between two job offers in different states: the same $60,000 salary can leave over $1,000 a year more in one state than another. Run this calculator once per offer, with the health cost and 401(k) percentage you would actually choose, and compare yearly take-home pay.</p>
+<p>Paid every two weeks? That is 26 paychecks a year, so two months bring a third payday — a natural moment to top up savings. Twice a month is 24 paychecks, each a little larger, with the same yearly total.</p>
+<div class="note"><strong>Estimate only.</strong> Local taxes, employer rounding and mid-year W-4 changes can move your real Georgia paycheck.</div>
+</section>
+<h2>Paycheck calculators by state</h2><div class="grid"><a class="card" href="/virginia-paycheck-calculator"><span class="tag">VA</span><h3>Virginia paycheck calculator</h3><p class="sub">Take-home pay with progressive rates from 2% to 5.75%.</p></a><a class="card" href="/new-jersey-paycheck-calculator"><span class="tag">NJ</span><h3>New Jersey paycheck calculator</h3><p class="sub">Take-home pay with progressive rates plus small state payroll programs.</p></a><a class="card" href="/georgia-paycheck-calculator"><span class="tag">GA</span><h3>Georgia paycheck calculator</h3><p class="sub">Take-home pay with a flat state income tax rate.</p></a><a class="card" href="/indiana-paycheck-calculator"><span class="tag">IN</span><h3>Indiana paycheck calculator</h3><p class="sub">Take-home pay with a flat state rate, with county tax added separately.</p></a><a class="card" href="/north-carolina-paycheck-calculator"><span class="tag">NC</span><h3>North Carolina paycheck calculator</h3><p class="sub">Take-home pay with a flat state income tax rate.</p></a><a class="card" href="/pennsylvania-paycheck-calculator"><span class="tag">PA</span><h3>Pennsylvania paycheck calculator</h3><p class="sub">Take-home pay with a flat 3.07% state rate, with local tax added separately.</p></a><a class="card" href="/michigan-paycheck-calculator"><span class="tag">MI</span><h3>Michigan paycheck calculator</h3><p class="sub">Take-home pay with a flat state rate, with city tax added separately.</p></a><a class="card" href="/illinois-paycheck-calculator"><span class="tag">IL</span><h3>Illinois paycheck calculator</h3><p class="sub">Take-home pay with a flat 4.95% state income tax rate.</p></a></div>
+<section class="card" style="margin-top:22px"><h2>Questions and answers</h2><details><summary>How much state tax does a $60,000 salary pay in Georgia?</summary><p>Use the calculator above with Georgia selected — it applies a flat state income tax rate on top of 2027 federal withholding, Social Security and Medicare, so you see the full paycheck, not just the state slice.</p></details><details><summary>Does Georgia tax my 401(k)?</summary><p>A traditional 401(k) lowers federal tax everywhere. State treatment varies — Pennsylvania, for example, taxes 401(k) contributions — so treat the state figure as an estimate and check your pay stub.</p></details><details><summary>How accurate is this?</summary><p>Federal withholding follows the 2027 IRS Publication 15-T method. State tax uses the published rate structure, rounded, without every local rule. Treat it as a close estimate, not tax advice.</p></details></section></main>
+<footer><div style="max-width:1080px;margin:0 auto">
+<a href="/">Paycheck Calculator</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms-and-conditions">Terms</a>
+<p>Estimates only, not tax advice. Federal figures use the 2027 IRS Publication 15-T withholding method; state figures use each state's published rate structure and are rounded. Your employer's payroll may differ slightly.</p>
+<p>© 2027 PaycheckCalcPro</p></div></footer>
+<script src="/app.js" defer></script></body></html>
