@@ -1,0 +1,25 @@
+# PaycheckCalcPro
+> Free 2027 US paycheck calculator: salary and hourly take-home pay after federal tax (IRS Publication 15-T), Social Security, Medicare and state tax for VA, NJ, GA, IN, NC, PA, MI, IL.
+
+## Pages
+- https://paycheckcalcpro.vercel.app/
+- https://paycheckcalcpro.vercel.app/virginia-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/new-jersey-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/georgia-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/indiana-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/north-carolina-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/pennsylvania-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/michigan-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/illinois-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/hourly-to-salary-chart
+- https://paycheckcalcpro.vercel.app/what-is-fit-on-my-paycheck
+- https://paycheckcalcpro.vercel.app/what-is-fica-on-my-paycheck
+- https://paycheckcalcpro.vercel.app/what-is-oasdi-on-my-paycheck
+- https://paycheckcalcpro.vercel.app/how-many-paychecks-in-a-year
+- https://paycheckcalcpro.vercel.app/how-much-of-my-paycheck-should-i-save
+- https://paycheckcalcpro.vercel.app/what-does-ytd-mean-on-a-paycheck
+- https://paycheckcalcpro.vercel.app/how-much-tax-is-taken-out-of-my-paycheck
+- https://paycheckcalcpro.vercel.app/about
+- https://paycheckcalcpro.vercel.app/contact
+- https://paycheckcalcpro.vercel.app/privacy-policy
+- https://paycheckcalcpro.vercel.app/terms-and-conditions
