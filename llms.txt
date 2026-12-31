@@ -11,6 +11,10 @@
 - https://paycheckcalcpro.vercel.app/pennsylvania-paycheck-calculator
 - https://paycheckcalcpro.vercel.app/michigan-paycheck-calculator
 - https://paycheckcalcpro.vercel.app/illinois-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/california-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/new-york-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/texas-paycheck-calculator
+- https://paycheckcalcpro.vercel.app/florida-paycheck-calculator
 - https://paycheckcalcpro.vercel.app/hourly-to-salary-chart
 - https://paycheckcalcpro.vercel.app/what-is-fit-on-my-paycheck
 - https://paycheckcalcpro.vercel.app/what-is-fica-on-my-paycheck
@@ -18,6 +22,8 @@
 - https://paycheckcalcpro.vercel.app/how-many-paychecks-in-a-year
 - https://paycheckcalcpro.vercel.app/how-much-of-my-paycheck-should-i-save
 - https://paycheckcalcpro.vercel.app/what-does-ytd-mean-on-a-paycheck
+- https://paycheckcalcpro.vercel.app/salary-after-tax-by-state
+- https://paycheckcalcpro.vercel.app/how-to-fill-out-w-4-form
 - https://paycheckcalcpro.vercel.app/how-much-tax-is-taken-out-of-my-paycheck
 - https://paycheckcalcpro.vercel.app/about
 - https://paycheckcalcpro.vercel.app/contact
