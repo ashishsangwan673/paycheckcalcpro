@@ -11,6 +11,10 @@ const ST={
  IN:{ded:1000,br:[[1e12,.0295]]},
  NC:{ded:12750,br:[[1e12,.0349]]},
  GA:{ded:15000,br:[[1e12,.0519]]},
+ CA:{ded:5540,br:[[10412,.01],[24684,.02],[38959,.04],[54081,.06],[68350,.08],[349137,.093],[418961,.103],[698271,.113],[1e12,.123]],extra:.012},
+ NY:{ded:8000,br:[[8500,.04],[11700,.045],[13900,.0525],[80650,.055],[215400,.06],[1077550,.0685],[5e6,.0965],[25e6,.103],[1e12,.109]]},
+ TX:{ded:0,br:[[1e12,0]]},
+ FL:{ded:0,br:[[1e12,0]]},
  NJ:{ded:1000,br:[[20000,.014],[35000,.0175],[40000,.035],[75000,.05525],[500000,.0637],[1e12,.0897]],extra:.011},
 };
 function stateTax(code,gross,status){const s=ST[code];if(!s)return 0;let ded=s.ded*(status==='mfj'?2:1);let inc=Math.max(0,gross-ded),tax=0,prev=0;for(const[cap,r]of s.br){if(inc>prev)tax+=(Math.min(inc,cap)-prev)*r;prev=cap;}return tax+(s.extra?gross*s.extra:0);}
